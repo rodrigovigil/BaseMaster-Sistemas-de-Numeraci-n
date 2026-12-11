@@ -1,0 +1,6 @@
+{
+  "name": "BaseMaster: Sistemas de Numeración",
+  "description": "Plataforma interactiva para aprender y practicar cambio de base entre sistemas de numeración, con teoría paso a paso, ejercicios interactivos, calculadora didáctica y seguimiento de progreso.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
