@@ -14,7 +14,8 @@ Generador Infinito ⚡: Genera de manera procedural preguntas infinitas para cua
 
 ##Acceso Rápido a Preguntas Aleatorias: Se añadió el botón "🎲 Pregunta Aleatoria" en la barra superior para obtener al instante un nuevo ejercicio dinámico en cualquier momento.
 
-## Distintivos e Información Contextual: Se incorporaron etiquetas visuales en el encabezado de cada ejercicio indicando si proviene de la Guía Oficial UTN o si fue Generada Aleatoriamente, junto con su nivel de dificultad y formato de respuesta (Opción Múltiple o Entrada Libre).
+## Distintivos e Información Contextual: 
+Se incorporaron etiquetas visuales en el encabezado de cada ejercicio indicando si proviene de la Guía Oficial UTN o si fue Generada Aleatoriamente, junto con su nivel de dificultad y formato de respuesta (Opción Múltiple o Entrada Libre).
 
 ## Además es posible seleccionar Categorías Temáticas Específicas:
 - Decimal a Otra Base: Práctica del método de divisiones sucesivas para la parte entera y multiplicaciones sucesivas para la parte fraccionaria.
