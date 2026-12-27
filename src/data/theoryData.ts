@@ -70,7 +70,7 @@ export const THEORY_SECTIONS: TheorySectionData[] = [
       {
         heading: 'Fórmula del Teorema Fundamental de la Numeración',
         text: 'Permite expresar el valor total de cualquier número en un sistema posicional de base b como la suma ponderada de cada dígito multiplicado por la potencia de la base correspondiente a su posición.',
-        formula: 'N = \\sum_{i = -k}^{n-1} d_i \\cdot b^i = d_{n-1} \\cdot b^{n-1} + \\dots + d_1 \\cdot b^1 + d_0 \\cdot b^0 + d_{-1} \\cdot b^{-1} + \\dots + d_{-k} \\cdot b^{-k}',
+        formula: 'N = ⟨dₙ₋₁ … d₁d₀, d₋₁ … d₋ₖ⟩ = ∑ᵢ₌₋ₖⁿ⁻¹ dᵢ · bⁱ = dₙ₋₁ · bⁿ⁻¹ + ⋯ + d₁ · b¹ + d₀ · b⁰ + d₋₁ · b⁻¹ + ⋯ + d₋ₖ · b⁻ᵏ',
         keyPoints: [
           'b: Base del sistema de numeración (número de símbolos permitidos).',
           'dᵢ: Símbolo o dígito en la posición i.',
